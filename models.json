@@ -849,10 +849,6 @@
             "label": "community/patbing/tower-writer (LLM)"
         },
         {
-            "name": "community/pegalink/jimmy",
-            "label": "community/pegalink/jimmy (LLM)"
-        },
-        {
             "name": "community/pollinations-ai/floret",
             "label": "community/pollinations-ai/floret (LLM)"
         },
@@ -907,6 +903,14 @@
         {
             "name": "community/rekty/towers-verdant-analytics",
             "label": "community/rekty/towers-verdant-analytics (LLM)"
+        },
+        {
+            "name": "community/scriptsnsenses-sys/deepseek-v4-flash-0731",
+            "label": "community/scriptsnsenses-sys/deepseek-v4-flash-0731 (LLM)"
+        },
+        {
+            "name": "community/scriptsnsenses-sys/minimax-m3.1-flash-free",
+            "label": "community/scriptsnsenses-sys/minimax-m3.1-flash-free (LLM)"
         },
         {
             "name": "community/sharktide/3D-agent",
