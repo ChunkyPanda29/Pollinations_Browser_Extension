@@ -673,6 +673,10 @@
             "label": "community/MarcosFRG/gemma-4-31b:paid \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/MarcosFRG/glm-5.3-flash",
+            "label": "community/MarcosFRG/glm-5.3-flash (LLM)"
+        },
+        {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
             "label": "community/MarcosFRG/qwen3.8-27b:paid \ud83d\udc8e (LLM)"
         },
