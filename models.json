@@ -1049,10 +1049,6 @@
             "label": "community/scriptsnsenses-sys/converse-1.4:free (LLM)"
         },
         {
-            "name": "community/scriptsnsenses-sys/deepseek-v4-flash-0731",
-            "label": "community/scriptsnsenses-sys/deepseek-v4-flash-0731 (LLM)"
-        },
-        {
             "name": "community/sharktide/3D-agent",
             "label": "community/sharktide/3D-agent (LLM)"
         },
