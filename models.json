@@ -189,10 +189,6 @@
             "label": "community/sharktide/inferenceport-ai-lightning-image-turbo (T2I/I2I)"
         },
         {
-            "name": "community/tomdacatto/gpt-image-2.5-sunburst",
-            "label": "community/tomdacatto/gpt-image-2.5-sunburst (T2I/I2I)"
-        },
-        {
             "name": "community/tomdacatto/grok-imagine-2",
             "label": "community/tomdacatto/grok-imagine-2 \ud83d\udc8e (T2I)"
         },
@@ -203,10 +199,6 @@
         {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
-        },
-        {
-            "name": "community/vendouple/uncensored-image-v2",
-            "label": "community/vendouple/uncensored-image-v2 \ud83d\udc8e (T2I)"
         },
         {
             "name": "google/gemini-2.5-flash-image",
@@ -609,18 +601,6 @@
             "label": "cohere/command-a-plus \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/chatgpt",
-            "label": "community/AkshayCoder48/chatgpt (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/chatgpt-search",
-            "label": "community/AkshayCoder48/chatgpt-search (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/claude",
-            "label": "community/AkshayCoder48/claude (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/claude-fable-5",
             "label": "community/AkshayCoder48/claude-fable-5 (LLM)"
         },
@@ -633,24 +613,12 @@
             "label": "community/AkshayCoder48/claude-opus-5 (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/claude-search",
-            "label": "community/AkshayCoder48/claude-search (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/claude-sonnet-5",
             "label": "community/AkshayCoder48/claude-sonnet-5 (LLM)"
         },
         {
             "name": "community/AkshayCoder48/code-pair",
             "label": "community/AkshayCoder48/code-pair \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/codestral-latest",
-            "label": "community/AkshayCoder48/codestral-latest (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/deepseek",
-            "label": "community/AkshayCoder48/deepseek (LLM)"
         },
         {
             "name": "community/AkshayCoder48/deepseek-v4-pro",
@@ -689,10 +657,6 @@
             "label": "community/AkshayCoder48/gpt-5.6-sol (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/gpt-o4-mini-no-login",
-            "label": "community/AkshayCoder48/gpt-o4-mini-no-login (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/grok-4-3",
             "label": "community/AkshayCoder48/grok-4-3 (LLM)"
         },
@@ -701,44 +665,12 @@
             "label": "community/AkshayCoder48/grok-4-6 (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/grok-search",
-            "label": "community/AkshayCoder48/grok-search (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/kilo-auto-small",
-            "label": "community/AkshayCoder48/kilo-auto-small (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/kimi-k3",
             "label": "community/AkshayCoder48/kimi-k3 (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/lfm-7b",
-            "label": "community/AkshayCoder48/lfm-7b (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/meta",
-            "label": "community/AkshayCoder48/meta (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/meta-search",
-            "label": "community/AkshayCoder48/meta-search (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/perplexity",
-            "label": "community/AkshayCoder48/perplexity (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/perplexity-search",
-            "label": "community/AkshayCoder48/perplexity-search (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/prompt-to-art",
             "label": "community/AkshayCoder48/prompt-to-art \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/qwen",
-            "label": "community/AkshayCoder48/qwen (LLM)"
         },
         {
             "name": "community/AkshayCoder48/qwen3-coder-480b",
@@ -749,44 +681,8 @@
             "label": "community/AkshayCoder48/researcher \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/Bakhshi7889/gemma-4-31b-it",
-            "label": "community/Bakhshi7889/gemma-4-31b-it (LLM)"
-        },
-        {
             "name": "community/Bakhshi7889/step-5-preview",
             "label": "community/Bakhshi7889/step-5-preview (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-deepseek-coder-v2",
-            "label": "community/Brybod123/bryllm-deepseek-coder-v2 (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-deepseek-r1-8b",
-            "label": "community/Brybod123/bryllm-deepseek-r1-8b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-gpt-oss-20b",
-            "label": "community/Brybod123/bryllm-gpt-oss-20b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-nemotron-cascade-2",
-            "label": "community/Brybod123/bryllm-nemotron-cascade-2 (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-nemotron-nano-30b",
-            "label": "community/Brybod123/bryllm-nemotron-nano-30b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-north-mini-code",
-            "label": "community/Brybod123/bryllm-north-mini-code (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-qwen3-coder-30b",
-            "label": "community/Brybod123/bryllm-qwen3-coder-30b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-qwen35-08b",
-            "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
         },
         {
             "name": "community/Catniti/agnes-3.0-flash",
@@ -817,16 +713,16 @@
             "label": "community/Catniti/nemotron-3.5-lightning (LLM)"
         },
         {
-            "name": "community/Circuit-Overtime/OreoLook",
-            "label": "community/Circuit-Overtime/OreoLook (LLM)"
-        },
-        {
             "name": "community/CloudCompile/Deepseek-v4.1-flash-1017",
             "label": "community/CloudCompile/Deepseek-v4.1-flash-1017 (LLM)"
         },
         {
             "name": "community/CloudCompile/fusion-exp",
             "label": "community/CloudCompile/fusion-exp (LLM)"
+        },
+        {
+            "name": "community/CloudCompile/fusion-exp-free",
+            "label": "community/CloudCompile/fusion-exp-free (LLM)"
         },
         {
             "name": "community/Creatneworld/catgpt-comic",
@@ -843,10 +739,6 @@
         {
             "name": "community/Creatneworld/sirius-elevator-descent",
             "label": "community/Creatneworld/sirius-elevator-descent \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/Davizigjojo/FreeLLMAPI",
-            "label": "community/Davizigjojo/FreeLLMAPI (LLM)"
         },
         {
             "name": "community/Davizigjojo/blazerrouter",
@@ -873,16 +765,8 @@
             "label": "community/Lorodn4x/deepseek-v4-pro \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/MarcosFRG/deepseek-v3.2",
-            "label": "community/MarcosFRG/deepseek-v3.2 (LLM)"
-        },
-        {
             "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
             "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/MarcosFRG/gemini-3-flash-preview:paid",
-            "label": "community/MarcosFRG/gemini-3-flash-preview:paid \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/gemma-4-31b:paid",
@@ -1089,6 +973,10 @@
             "label": "community/danhquach/prompt-enhancer (LLM)"
         },
         {
+            "name": "community/fabricetayou/fabel",
+            "label": "community/fabricetayou/fabel (LLM)"
+        },
+        {
             "name": "community/fabricetayou/pica",
             "label": "community/fabricetayou/pica (LLM)"
         },
@@ -1101,16 +989,8 @@
             "label": "community/iotserver24/glm-5.3 \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/iotserver24/gpt-5-6-sol",
-            "label": "community/iotserver24/gpt-5-6-sol (LLM)"
-        },
-        {
             "name": "community/iotserver24/kimi-k3",
             "label": "community/iotserver24/kimi-k3 \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/iotserver24/route-r3ap3r",
-            "label": "community/iotserver24/route-r3ap3r (LLM)"
         },
         {
             "name": "community/iotserver24/supercharge",
@@ -1233,12 +1113,20 @@
             "label": "community/scriptsnsenses-sys/converse-1.4:free (LLM)"
         },
         {
+            "name": "community/scriptsnsenses-sys/deepseek-v4-flash-0731",
+            "label": "community/scriptsnsenses-sys/deepseek-v4-flash-0731 (LLM)"
+        },
+        {
             "name": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017",
             "label": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017 (LLM)"
         },
         {
             "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
             "label": "community/scriptsnsenses-sys/gpt-6-luna:free (LLM)"
+        },
+        {
+            "name": "community/scriptsnsenses-sys/minimax-m3.1-flash-free",
+            "label": "community/scriptsnsenses-sys/minimax-m3.1-flash-free (LLM)"
         },
         {
             "name": "community/sharktide/3D-agent",
@@ -1305,14 +1193,6 @@
             "label": "community/smplstuff/title-generator (LLM)"
         },
         {
-            "name": "community/solarnode-developement/M3",
-            "label": "community/solarnode-developement/M3 (LLM)"
-        },
-        {
-            "name": "community/timemachine-studio/mercury2",
-            "label": "community/timemachine-studio/mercury2 (LLM)"
-        },
-        {
             "name": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B",
             "label": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B \ud83d\udc8e (LLM)"
         },
@@ -1323,10 +1203,6 @@
         {
             "name": "community/tomdacatto/gemini-3-8-flash",
             "label": "community/tomdacatto/gemini-3-8-flash \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/tomdacatto/gemma-4-31B-it-uncensored",
-            "label": "community/tomdacatto/gemma-4-31B-it-uncensored \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/tomdacatto/gotcha-scout",
@@ -1375,14 +1251,6 @@
         {
             "name": "community/vendouple/claude-sonnet-5.5:stable",
             "label": "community/vendouple/claude-sonnet-5.5:stable \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/vendouple/deepseek-v4.1-flash-1017",
-            "label": "community/vendouple/deepseek-v4.1-flash-1017 (LLM)"
-        },
-        {
-            "name": "community/vendouple/gpt-6-luna",
-            "label": "community/vendouple/gpt-6-luna (LLM)"
         },
         {
             "name": "community/vendouple/gpt-6-luna:stable",
