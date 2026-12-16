@@ -193,10 +193,6 @@
             "label": "community/sharktide/inferenceport-ai-lightning-image-turbo (T2I/I2I)"
         },
         {
-            "name": "community/tomdacatto/gpt-image-2.5-sunburst",
-            "label": "community/tomdacatto/gpt-image-2.5-sunburst (T2I/I2I)"
-        },
-        {
             "name": "community/tomdacatto/grok-imagine-2",
             "label": "community/tomdacatto/grok-imagine-2 \ud83d\udc8e (T2I)"
         },
@@ -205,8 +201,20 @@
             "label": "community/tomdacatto/grok-imagine-2-quest (T2I)"
         },
         {
+            "name": "community/tomdacatto/nano-banana-pro",
+            "label": "community/tomdacatto/nano-banana-pro (T2I)"
+        },
+        {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
+        },
+        {
+            "name": "community/vendouple/animagine",
+            "label": "community/vendouple/animagine (T2I)"
+        },
+        {
+            "name": "community/vendouple/nano-banana-pro",
+            "label": "community/vendouple/nano-banana-pro (T2I)"
         },
         {
             "name": "community/vendouple/uncensored-image-v2",
@@ -697,16 +705,16 @@
             "label": "community/Bakhshi7889/step-5-preview (LLM)"
         },
         {
-            "name": "community/Brybod123/bryllm-qwen35-08b",
-            "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
-        },
-        {
             "name": "community/Catniti/agnes-3.0-flash",
             "label": "community/Catniti/agnes-3.0-flash (LLM)"
         },
         {
             "name": "community/Catniti/catniti-ai-agent",
             "label": "community/Catniti/catniti-ai-agent (LLM)"
+        },
+        {
+            "name": "community/Catniti/command-a-plus",
+            "label": "community/Catniti/command-a-plus (LLM)"
         },
         {
             "name": "community/Catniti/gemini-4-carbon",
@@ -731,6 +739,10 @@
         {
             "name": "community/Catniti/nemotron-3.5-lightning",
             "label": "community/Catniti/nemotron-3.5-lightning (LLM)"
+        },
+        {
+            "name": "community/Catniti/north-mini-code",
+            "label": "community/Catniti/north-mini-code (LLM)"
         },
         {
             "name": "community/CloudCompile/Deepseek-v4.1-flash-1017",
@@ -773,12 +785,12 @@
             "label": "community/Guest453/show-your-work (LLM)"
         },
         {
-            "name": "community/JustScriptzz/claude-opus-4-5",
-            "label": "community/JustScriptzz/claude-opus-4-5 (LLM)"
-        },
-        {
             "name": "community/Lorodn4x/deepseek-v4-pro",
             "label": "community/Lorodn4x/deepseek-v4-pro \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/Lorodn4x/ps5-beta",
+            "label": "community/Lorodn4x/ps5-beta (LLM)"
         },
         {
             "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
@@ -787,10 +799,6 @@
         {
             "name": "community/MarcosFRG/gemma-4-31b:paid",
             "label": "community/MarcosFRG/gemma-4-31b:paid \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/MarcosFRG/glm-5.3-flash",
-            "label": "community/MarcosFRG/glm-5.3-flash (LLM)"
         },
         {
             "name": "community/MarcosFRG/glm-5.3-flash:paid",
@@ -913,18 +921,6 @@
             "label": "community/aikhusus2025-ctrl/sirius-scorekeeper (LLM)"
         },
         {
-            "name": "community/chigwell/claude-fable-5-2",
-            "label": "community/chigwell/claude-fable-5-2 \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/chigwell/claude-haiku-5-5",
-            "label": "community/chigwell/claude-haiku-5-5 \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/chigwell/claude-opus-5-5",
-            "label": "community/chigwell/claude-opus-5-5 \ud83d\udc8e (LLM)"
-        },
-        {
             "name": "community/chigwell/gemini-4-argon",
             "label": "community/chigwell/gemini-4-argon \ud83d\udc8e (LLM)"
         },
@@ -979,6 +975,14 @@
         {
             "name": "community/fadyabohamza-netizen/frugal",
             "label": "community/fadyabohamza-netizen/frugal (LLM)"
+        },
+        {
+            "name": "community/gggff123/qwen3.8-27b:free",
+            "label": "community/gggff123/qwen3.8-27b:free (LLM)"
+        },
+        {
+            "name": "community/immature-yt/alara-nova-1",
+            "label": "community/immature-yt/alara-nova-1 (LLM)"
         },
         {
             "name": "community/iotserver24/glm-5.3",
@@ -1105,10 +1109,6 @@
             "label": "community/scriptsnsenses-sys/gpt-6-luna:free (LLM)"
         },
         {
-            "name": "community/scriptsnsenses-sys/minimax-m3.1-flash-free",
-            "label": "community/scriptsnsenses-sys/minimax-m3.1-flash-free (LLM)"
-        },
-        {
             "name": "community/sharktide/3D-agent",
             "label": "community/sharktide/3D-agent (LLM)"
         },
@@ -1183,10 +1183,6 @@
         {
             "name": "community/tomdacatto/llama-3-70B-uncensored",
             "label": "community/tomdacatto/llama-3-70B-uncensored \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/tomdacatto/tiered-health-router",
-            "label": "community/tomdacatto/tiered-health-router (LLM)"
         },
         {
             "name": "community/tomdacatto/tower-fieldnotes",
@@ -1322,7 +1318,7 @@
         },
         {
             "name": "deepseek/deepseek-v4.1-flash-1214",
-            "label": "deepseek/deepseek-v4.1-flash-1214 (LLM)"
+            "label": "deepseek/deepseek-v4.1-flash-1214 \ud83d\udc8e (LLM)"
         },
         {
             "name": "google/gemini-2.5-flash-lite",
@@ -1547,6 +1543,10 @@
         {
             "name": "moonshotai/kimi-k3.1-pro-highspeed",
             "label": "moonshotai/kimi-k3.1-pro-highspeed \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "nace-ai/drex-max-v2",
+            "label": "nace-ai/drex-max-v2 \ud83d\udc8e (LLM)"
         },
         {
             "name": "nvidia/nemotron-3-ultra",
@@ -1859,6 +1859,16 @@
         {
             "name": "community/Saauf/whisper-large-v3-turbo",
             "label": "community/Saauf/whisper-large-v3-turbo (Audio)",
+            "voices": []
+        },
+        {
+            "name": "community/fcfngor-ui/multilingual-tts",
+            "label": "community/fcfngor-ui/multilingual-tts (Audio)",
+            "voices": []
+        },
+        {
+            "name": "community/fcfngor-ui/translate-and-speak",
+            "label": "community/fcfngor-ui/translate-and-speak (Audio)",
             "voices": []
         },
         {
