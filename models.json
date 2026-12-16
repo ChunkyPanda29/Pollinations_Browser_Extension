@@ -73,6 +73,10 @@
             "label": "bytedance/seedream-5.0-pro \ud83d\udc8e (T2I/I2I)"
         },
         {
+            "name": "community/MarcosFRG/flux-schnell:paid",
+            "label": "community/MarcosFRG/flux-schnell:paid \ud83d\udc8e (T2I)"
+        },
+        {
             "name": "community/Saauf/flux-2-klein-4b",
             "label": "community/Saauf/flux-2-klein-4b \ud83d\udc8e (T2I)"
         },
@@ -189,6 +193,10 @@
             "label": "community/sharktide/inferenceport-ai-lightning-image-turbo (T2I/I2I)"
         },
         {
+            "name": "community/tomdacatto/gpt-image-2.5-sunburst",
+            "label": "community/tomdacatto/gpt-image-2.5-sunburst (T2I/I2I)"
+        },
+        {
             "name": "community/tomdacatto/grok-imagine-2",
             "label": "community/tomdacatto/grok-imagine-2 \ud83d\udc8e (T2I)"
         },
@@ -199,6 +207,10 @@
         {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
+        },
+        {
+            "name": "community/vendouple/uncensored-image-v2",
+            "label": "community/vendouple/uncensored-image-v2 \ud83d\udc8e (T2I)"
         },
         {
             "name": "google/gemini-2.5-flash-image",
@@ -721,10 +733,6 @@
             "label": "community/Catniti/nemotron-3.5-lightning (LLM)"
         },
         {
-            "name": "community/Catniti/qwen3.8-27b",
-            "label": "community/Catniti/qwen3.8-27b (LLM)"
-        },
-        {
             "name": "community/CloudCompile/Deepseek-v4.1-flash-1017",
             "label": "community/CloudCompile/Deepseek-v4.1-flash-1017 (LLM)"
         },
@@ -763,6 +771,10 @@
         {
             "name": "community/Guest453/show-your-work",
             "label": "community/Guest453/show-your-work (LLM)"
+        },
+        {
+            "name": "community/JustScriptzz/claude-opus-4-5",
+            "label": "community/JustScriptzz/claude-opus-4-5 (LLM)"
         },
         {
             "name": "community/Lorodn4x/deepseek-v4-pro",
@@ -853,10 +865,6 @@
             "label": "community/Saauf/llama3.1-8B:ultrafast (LLM)"
         },
         {
-            "name": "community/Saauf/mistral-large-4",
-            "label": "community/Saauf/mistral-large-4 (LLM)"
-        },
-        {
             "name": "community/Saauf/nemotron-3-ultra",
             "label": "community/Saauf/nemotron-3-ultra (LLM)"
         },
@@ -871,10 +879,6 @@
         {
             "name": "community/Saauf/step-5-preview",
             "label": "community/Saauf/step-5-preview (LLM)"
-        },
-        {
-            "name": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free",
-            "label": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free (LLM)"
         },
         {
             "name": "community/YoannDev90/qwen3.7-flash",
@@ -977,10 +981,6 @@
             "label": "community/fadyabohamza-netizen/frugal (LLM)"
         },
         {
-            "name": "community/gggff123/qwen3.8-27b:free",
-            "label": "community/gggff123/qwen3.8-27b:free (LLM)"
-        },
-        {
             "name": "community/iotserver24/glm-5.3",
             "label": "community/iotserver24/glm-5.3 \ud83d\udc8e (LLM)"
         },
@@ -1073,6 +1073,10 @@
             "label": "community/rekty/towers-lumen-health (LLM)"
         },
         {
+            "name": "community/rekty/towers-neon-games-studio",
+            "label": "community/rekty/towers-neon-games-studio (LLM)"
+        },
+        {
             "name": "community/rekty/towers-orbit-education",
             "label": "community/rekty/towers-orbit-education (LLM)"
         },
@@ -1093,16 +1097,16 @@
             "label": "community/rekty/towers-verdant-analytics (LLM)"
         },
         {
-            "name": "community/scriptsnsenses-sys/deepseek-v4-flash-0731",
-            "label": "community/scriptsnsenses-sys/deepseek-v4-flash-0731 (LLM)"
-        },
-        {
             "name": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017",
             "label": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017 (LLM)"
         },
         {
             "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
             "label": "community/scriptsnsenses-sys/gpt-6-luna:free (LLM)"
+        },
+        {
+            "name": "community/scriptsnsenses-sys/minimax-m3.1-flash-free",
+            "label": "community/scriptsnsenses-sys/minimax-m3.1-flash-free (LLM)"
         },
         {
             "name": "community/sharktide/3D-agent",
@@ -1169,10 +1173,6 @@
             "label": "community/smplstuff/title-generator (LLM)"
         },
         {
-            "name": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B",
-            "label": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B \ud83d\udc8e (LLM)"
-        },
-        {
             "name": "community/tomdacatto/gemini-3-8-flash",
             "label": "community/tomdacatto/gemini-3-8-flash \ud83d\udc8e (LLM)"
         },
@@ -1197,12 +1197,20 @@
             "label": "community/tomdacatto/tower-kitchen-table (LLM)"
         },
         {
+            "name": "community/tomdacatto/tower-lumen-repairs",
+            "label": "community/tomdacatto/tower-lumen-repairs (LLM)"
+        },
+        {
             "name": "community/tomdacatto/tower-noticeboard",
             "label": "community/tomdacatto/tower-noticeboard (LLM)"
         },
         {
             "name": "community/tomdacatto/tower-patchwork",
             "label": "community/tomdacatto/tower-patchwork (LLM)"
+        },
+        {
+            "name": "community/tomdacatto/tower-seedbank",
+            "label": "community/tomdacatto/tower-seedbank (LLM)"
         },
         {
             "name": "community/tomdacatto/tower-stillwater",
@@ -1311,6 +1319,10 @@
         {
             "name": "deepseek/deepseek-v4.1-flash-1017",
             "label": "deepseek/deepseek-v4.1-flash-1017 (LLM)"
+        },
+        {
+            "name": "deepseek/deepseek-v4.1-flash-1214",
+            "label": "deepseek/deepseek-v4.1-flash-1214 (LLM)"
         },
         {
             "name": "google/gemini-2.5-flash-lite",
@@ -1554,7 +1566,7 @@
         },
         {
             "name": "openai/gpt-5-nano",
-            "label": "openai/gpt-5-nano (LLM)"
+            "label": "openai/gpt-5-nano \ud83d\udc8e (LLM)"
         },
         {
             "name": "openai/gpt-5.3-codex",
