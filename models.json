@@ -189,10 +189,6 @@
             "label": "community/sharktide/inferenceport-ai-lightning-image-plus (T2I/I2I)"
         },
         {
-            "name": "community/sharktide/inferenceport-ai-lightning-image-turbo",
-            "label": "community/sharktide/inferenceport-ai-lightning-image-turbo (T2I/I2I)"
-        },
-        {
             "name": "community/tomdacatto/grok-imagine-2",
             "label": "community/tomdacatto/grok-imagine-2 \ud83d\udc8e (T2I)"
         },
@@ -201,16 +197,12 @@
             "label": "community/tomdacatto/grok-imagine-2-quest (T2I)"
         },
         {
-            "name": "community/tomdacatto/nano-banana-pro",
-            "label": "community/tomdacatto/nano-banana-pro (T2I)"
+            "name": "community/tomdacatto/nano-banana",
+            "label": "community/tomdacatto/nano-banana (T2I)"
         },
         {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
-        },
-        {
-            "name": "community/vendouple/animagine",
-            "label": "community/vendouple/animagine (T2I)"
         },
         {
             "name": "community/vendouple/nano-banana-pro",
@@ -705,6 +697,10 @@
             "label": "community/Bakhshi7889/step-5-preview (LLM)"
         },
         {
+            "name": "community/Brybod123/bryllm-qwen35-08b",
+            "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
+        },
+        {
             "name": "community/Catniti/agnes-3.0-flash",
             "label": "community/Catniti/agnes-3.0-flash (LLM)"
         },
@@ -745,14 +741,6 @@
             "label": "community/Catniti/north-mini-code (LLM)"
         },
         {
-            "name": "community/CloudCompile/Deepseek-v4.1-flash-1017",
-            "label": "community/CloudCompile/Deepseek-v4.1-flash-1017 (LLM)"
-        },
-        {
-            "name": "community/CloudCompile/fusion-exp-free",
-            "label": "community/CloudCompile/fusion-exp-free (LLM)"
-        },
-        {
             "name": "community/Creatneworld/catgpt-comic",
             "label": "community/Creatneworld/catgpt-comic \ud83d\udc8e (LLM)"
         },
@@ -767,10 +755,6 @@
         {
             "name": "community/Creatneworld/sirius-elevator-descent",
             "label": "community/Creatneworld/sirius-elevator-descent \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/Davizigjojo/blazerrouter",
-            "label": "community/Davizigjojo/blazerrouter (LLM)"
         },
         {
             "name": "community/Derlifed/retail-fastfood-interview-coach",
@@ -793,12 +777,20 @@
             "label": "community/Lorodn4x/ps5-beta (LLM)"
         },
         {
+            "name": "community/MarcosFRG/deepseek-v3.2",
+            "label": "community/MarcosFRG/deepseek-v3.2 (LLM)"
+        },
+        {
             "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
             "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/gemma-4-31b:paid",
             "label": "community/MarcosFRG/gemma-4-31b:paid \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/MarcosFRG/glm-5.3-flash",
+            "label": "community/MarcosFRG/glm-5.3-flash (LLM)"
         },
         {
             "name": "community/MarcosFRG/glm-5.3-flash:paid",
@@ -977,10 +969,6 @@
             "label": "community/fadyabohamza-netizen/frugal (LLM)"
         },
         {
-            "name": "community/gggff123/qwen3.8-27b:free",
-            "label": "community/gggff123/qwen3.8-27b:free (LLM)"
-        },
-        {
             "name": "community/immature-yt/alara-nova-1",
             "label": "community/immature-yt/alara-nova-1 (LLM)"
         },
@@ -1025,6 +1013,10 @@
             "label": "community/mhmdrizki803-boop/towers-signal-reports (LLM)"
         },
         {
+            "name": "community/mikl-shortcuts/ministral-3",
+            "label": "community/mikl-shortcuts/ministral-3 (LLM)"
+        },
+        {
             "name": "community/patbing/tower-researcher",
             "label": "community/patbing/tower-researcher (LLM)"
         },
@@ -1046,7 +1038,7 @@
         },
         {
             "name": "community/pollinations-ai/midijourney",
-            "label": "community/pollinations-ai/midijourney \ud83d\udc8e (LLM)"
+            "label": "community/pollinations-ai/midijourney (LLM)"
         },
         {
             "name": "community/pollinations-ai/opposite-prompt",
@@ -1125,6 +1117,10 @@
             "label": "community/sharktide/azure-nemotron-3-ultra:data-zone (LLM)"
         },
         {
+            "name": "community/sharktide/deepseek-v4.1-flash-1214:ultraflex",
+            "label": "community/sharktide/deepseek-v4.1-flash-1214:ultraflex \ud83d\udc8e (LLM)"
+        },
+        {
             "name": "community/sharktide/inferenceport-ai-deepseek-v3.2:azure:data-zone",
             "label": "community/sharktide/inferenceport-ai-deepseek-v3.2:azure:data-zone \ud83d\udc8e (LLM)"
         },
@@ -1143,10 +1139,6 @@
         {
             "name": "community/sharktide/inferenceport-ai-kimi-k2.7-code-deep-logician",
             "label": "community/sharktide/inferenceport-ai-kimi-k2.7-code-deep-logician \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/sharktide/inferenceport-ai-lightning-text-v2",
-            "label": "community/sharktide/inferenceport-ai-lightning-text-v2 (LLM)"
         },
         {
             "name": "community/sharktide/inferenceport-ai-lightning-text-v2-expanded-knowledge",
@@ -1249,6 +1241,10 @@
             "label": "community/vendouple/mimo-v2.6-pro \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/voodoohop/airforce-grok-4-fast",
+            "label": "community/voodoohop/airforce-grok-4-fast (LLM)"
+        },
+        {
             "name": "community/voodoohop/catgpt-comic",
             "label": "community/voodoohop/catgpt-comic \ud83d\udc8e (LLM)"
         },
@@ -1303,6 +1299,10 @@
         {
             "name": "community/zero2launch/gemini-3.6-flash",
             "label": "community/zero2launch/gemini-3.6-flash \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/zero2launch/gemini-3.7-flash",
+            "label": "community/zero2launch/gemini-3.7-flash (LLM)"
         },
         {
             "name": "deepseek/deepseek-v4-flash-vision-exp",
@@ -1602,7 +1602,7 @@
         },
         {
             "name": "openai/gpt-6-astra",
-            "label": "openai/gpt-6-astra \ud83d\udc8e (LLM)"
+            "label": "openai/gpt-6-astra (LLM)"
         },
         {
             "name": "openai/gpt-6-luna",
@@ -1610,7 +1610,7 @@
         },
         {
             "name": "openai/gpt-6-luna-decisions",
-            "label": "openai/gpt-6-luna-decisions \ud83d\udc8e (LLM)"
+            "label": "openai/gpt-6-luna-decisions (LLM)"
         },
         {
             "name": "openai/gpt-6-sol",
@@ -1626,7 +1626,7 @@
         },
         {
             "name": "openai/gpt-6.2-astra",
-            "label": "openai/gpt-6.2-astra \ud83d\udc8e (LLM)"
+            "label": "openai/gpt-6.2-astra (LLM)"
         },
         {
             "name": "openai/gpt-6.2-sol",
@@ -1749,12 +1749,12 @@
             "label": "tencent/hy3 \ud83d\udc8e (LLM)"
         },
         {
-            "name": "tencent/hy4-flash",
-            "label": "tencent/hy4-flash (LLM)"
+            "name": "tencent/hy4",
+            "label": "tencent/hy4 \ud83d\udc8e (LLM)"
         },
         {
-            "name": "tencent/hy4-preview",
-            "label": "tencent/hy4-preview \ud83d\udc8e (LLM)"
+            "name": "tencent/hy4-flash",
+            "label": "tencent/hy4-flash (LLM)"
         },
         {
             "name": "thinkingmachines/inkling-2-mini",
@@ -2706,7 +2706,7 @@
         },
         {
             "name": "zyphra/zonos3-mini",
-            "label": "zyphra/zonos3-mini \ud83d\udc8e (Audio)",
+            "label": "zyphra/zonos3-mini (Audio)",
             "voices": [
                 "alloy"
             ]
