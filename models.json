@@ -1109,16 +1109,8 @@
             "label": "community/rekty/towers-verdant-analytics (LLM)"
         },
         {
-            "name": "community/scriptsnsenses-sys/deepseek-v4-flash-0731",
-            "label": "community/scriptsnsenses-sys/deepseek-v4-flash-0731 (LLM)"
-        },
-        {
             "name": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017",
             "label": "community/scriptsnsenses-sys/deepseek-v4.1-flash-1017 (LLM)"
-        },
-        {
-            "name": "community/scriptsnsenses-sys/minimax-m3.1-flash-free",
-            "label": "community/scriptsnsenses-sys/minimax-m3.1-flash-free (LLM)"
         },
         {
             "name": "community/sharktide/3D-agent",
