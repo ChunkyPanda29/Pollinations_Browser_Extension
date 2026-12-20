@@ -193,10 +193,6 @@
             "label": "community/sharktide/inferenceport-ai-lightning-image-turbo (T2I/I2I)"
         },
         {
-            "name": "community/tomdacatto/gpt-image-2.5-flare",
-            "label": "community/tomdacatto/gpt-image-2.5-flare (T2I/I2I)"
-        },
-        {
             "name": "community/tomdacatto/grok-imagine-2",
             "label": "community/tomdacatto/grok-imagine-2 \ud83d\udc8e (T2I)"
         },
@@ -451,6 +447,10 @@
             "label": "bytedance/seedance-2.5-flash \ud83d\udc8e (T2V/I2V)"
         },
         {
+            "name": "bytedance/seedance-2.6",
+            "label": "bytedance/seedance-2.6 \ud83d\udc8e (T2V/I2V)"
+        },
+        {
             "name": "google/gemini-omni-1.2-flash",
             "label": "google/gemini-omni-1.2-flash \ud83d\udc8e (T2V/I2V)"
         },
@@ -525,6 +525,10 @@
         {
             "name": "prunaai/p-video-2-pro-replace",
             "label": "prunaai/p-video-2-pro-replace \ud83d\udc8e (T2V/I2V)"
+        },
+        {
+            "name": "prunaai/p-video-edit",
+            "label": "prunaai/p-video-edit \ud83d\udc8e (T2V/I2V)"
         },
         {
             "name": "prunaai/p-video-upscale",
@@ -625,10 +629,6 @@
             "label": "cohere/command-a-plus \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/claude",
-            "label": "community/AkshayCoder48/claude (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/claude-fable-5",
             "label": "community/AkshayCoder48/claude-fable-5 (LLM)"
         },
@@ -681,6 +681,10 @@
             "label": "community/AkshayCoder48/gpt-5-6-luna (LLM)"
         },
         {
+            "name": "community/AkshayCoder48/gpt-5.4-mini-no-login",
+            "label": "community/AkshayCoder48/gpt-5.4-mini-no-login (LLM)"
+        },
+        {
             "name": "community/AkshayCoder48/gpt-5.6-sol",
             "label": "community/AkshayCoder48/gpt-5.6-sol (LLM)"
         },
@@ -691,10 +695,6 @@
         {
             "name": "community/AkshayCoder48/grok-4-6",
             "label": "community/AkshayCoder48/grok-4-6 (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/grok-search",
-            "label": "community/AkshayCoder48/grok-search (LLM)"
         },
         {
             "name": "community/AkshayCoder48/kimi-k3",
@@ -711,34 +711,6 @@
         {
             "name": "community/AkshayCoder48/researcher",
             "label": "community/AkshayCoder48/researcher \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/Bakhshi7889/step-5-preview",
-            "label": "community/Bakhshi7889/step-5-preview (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-nemotron-cascade-2",
-            "label": "community/Brybod123/bryllm-nemotron-cascade-2 (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-nemotron-nano-30b",
-            "label": "community/Brybod123/bryllm-nemotron-nano-30b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-north-mini-code",
-            "label": "community/Brybod123/bryllm-north-mini-code (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-qwen35-08b",
-            "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/brylm-qwen3-coder",
-            "label": "community/Brybod123/brylm-qwen3-coder (LLM)"
-        },
-        {
-            "name": "community/Catniti/agnes-3.0-flash",
-            "label": "community/Catniti/agnes-3.0-flash (LLM)"
         },
         {
             "name": "community/Catniti/catniti-ai-agent",
@@ -777,10 +749,6 @@
             "label": "community/Creatneworld/lamplighter \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/Creatneworld/pen",
-            "label": "community/Creatneworld/pen (LLM)"
-        },
-        {
             "name": "community/Creatneworld/sirius-elevator-descent",
             "label": "community/Creatneworld/sirius-elevator-descent \ud83d\udc8e (LLM)"
         },
@@ -805,10 +773,6 @@
             "label": "community/Lorodn4x/deepseek-v4-pro \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/MarcosFRG/deepseek-v3.2",
-            "label": "community/MarcosFRG/deepseek-v3.2 (LLM)"
-        },
-        {
             "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
             "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
         },
@@ -823,10 +787,6 @@
         {
             "name": "community/MarcosFRG/glm-5.3-flash:paid",
             "label": "community/MarcosFRG/glm-5.3-flash:paid \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/MarcosFRG/minimax-m3:paid",
-            "label": "community/MarcosFRG/minimax-m3:paid \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
@@ -897,16 +857,8 @@
             "label": "community/Saauf/nemotron-3-ultra (LLM)"
         },
         {
-            "name": "community/Saauf/nemotron-3.5-bolt",
-            "label": "community/Saauf/nemotron-3.5-bolt (LLM)"
-        },
-        {
             "name": "community/Saauf/nemotron-3.5-lightning",
             "label": "community/Saauf/nemotron-3.5-lightning (LLM)"
-        },
-        {
-            "name": "community/Saauf/step-5-preview",
-            "label": "community/Saauf/step-5-preview (LLM)"
         },
         {
             "name": "community/YoannDev90/qwen3.7-flash",
@@ -939,6 +891,38 @@
         {
             "name": "community/aikhusus2025-ctrl/sirius-scorekeeper",
             "label": "community/aikhusus2025-ctrl/sirius-scorekeeper (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-content-editor",
+            "label": "community/baimoyan2005/toa-content-editor (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-design-critic",
+            "label": "community/baimoyan2005/toa-design-critic (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-ledger-auditor",
+            "label": "community/baimoyan2005/toa-ledger-auditor (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-logistics-planner",
+            "label": "community/baimoyan2005/toa-logistics-planner (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-market-scout",
+            "label": "community/baimoyan2005/toa-market-scout (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-outreach-scout",
+            "label": "community/baimoyan2005/toa-outreach-scout (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-research-analyst",
+            "label": "community/baimoyan2005/toa-research-analyst (LLM)"
+        },
+        {
+            "name": "community/baimoyan2005/toa-systems-engineer",
+            "label": "community/baimoyan2005/toa-systems-engineer (LLM)"
         },
         {
             "name": "community/chigwell/gemini-4-argon",
@@ -1005,36 +989,12 @@
             "label": "community/iotserver24/kimi-k3 \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/mhmdrizki803-boop/towers-aurora-copy",
-            "label": "community/mhmdrizki803-boop/towers-aurora-copy (LLM)"
-        },
-        {
-            "name": "community/mhmdrizki803-boop/towers-byte-foundry",
-            "label": "community/mhmdrizki803-boop/towers-byte-foundry (LLM)"
-        },
-        {
-            "name": "community/mhmdrizki803-boop/towers-echo-support",
-            "label": "community/mhmdrizki803-boop/towers-echo-support (LLM)"
-        },
-        {
             "name": "community/mhmdrizki803-boop/towers-hexa-research",
             "label": "community/mhmdrizki803-boop/towers-hexa-research (LLM)"
         },
         {
-            "name": "community/mhmdrizki803-boop/towers-ledger-owls",
-            "label": "community/mhmdrizki803-boop/towers-ledger-owls (LLM)"
-        },
-        {
             "name": "community/mhmdrizki803-boop/towers-nova-outreach",
             "label": "community/mhmdrizki803-boop/towers-nova-outreach (LLM)"
-        },
-        {
-            "name": "community/mhmdrizki803-boop/towers-pixel-bloom",
-            "label": "community/mhmdrizki803-boop/towers-pixel-bloom (LLM)"
-        },
-        {
-            "name": "community/mhmdrizki803-boop/towers-signal-reports",
-            "label": "community/mhmdrizki803-boop/towers-signal-reports (LLM)"
         },
         {
             "name": "community/patbing/tower-researcher",
@@ -1109,10 +1069,6 @@
             "label": "community/rekty/towers-verdant-analytics (LLM)"
         },
         {
-            "name": "community/sharktide/3D-agent",
-            "label": "community/sharktide/3D-agent (LLM)"
-        },
-        {
             "name": "community/sharktide/azure-gpt-5.4-nano",
             "label": "community/sharktide/azure-gpt-5.4-nano (LLM)"
         },
@@ -1165,12 +1121,20 @@
             "label": "community/sharktide/inferenceport.ai-gpt-oss-20b (LLM)"
         },
         {
+            "name": "community/skullcrushercmd/gemini-3.1-pro-preview",
+            "label": "community/skullcrushercmd/gemini-3.1-pro-preview (LLM)"
+        },
+        {
             "name": "community/smplstuff/title-generator",
             "label": "community/smplstuff/title-generator (LLM)"
         },
         {
             "name": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B",
             "label": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/tomdacatto/Qwen3.8-Flash-Next",
+            "label": "community/tomdacatto/Qwen3.8-Flash-Next \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/tomdacatto/gemini-3-8-flash",
@@ -1257,20 +1221,12 @@
             "label": "community/voodoohop/email-overview \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/xiaotian1171/atrium-civic-atlas",
-            "label": "community/xiaotian1171/atrium-civic-atlas (LLM)"
-        },
-        {
             "name": "community/xiaotian1171/atrium-concierge",
             "label": "community/xiaotian1171/atrium-concierge (LLM)"
         },
         {
             "name": "community/xiaotian1171/atrium-mise-en-place",
             "label": "community/xiaotian1171/atrium-mise-en-place (LLM)"
-        },
-        {
-            "name": "community/xiaotian1171/atrium-soundpost",
-            "label": "community/xiaotian1171/atrium-soundpost (LLM)"
         },
         {
             "name": "community/zero2launch/gemini-3.6-flash",
@@ -1723,10 +1679,6 @@
         {
             "name": "stepfun/step-5",
             "label": "stepfun/step-5 \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "stepfun/step-5-preview",
-            "label": "stepfun/step-5-preview \ud83d\udc8e (LLM)"
         },
         {
             "name": "subquadratic/subq-savant-1.4",
