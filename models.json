@@ -545,6 +545,10 @@
     ],
     "text": [
         {
+            "name": "amazon/bedrock-guardrails",
+            "label": "amazon/bedrock-guardrails \ud83d\udc8e (LLM)"
+        },
+        {
             "name": "amazon/ergo-1.0",
             "label": "amazon/ergo-1.0 \ud83d\udc8e (LLM)"
         },
@@ -597,6 +601,10 @@
             "label": "anthropic/claude-opus-5.5:fast \ud83d\udc8e (LLM)"
         },
         {
+            "name": "anthropic/claude-opus-5.6",
+            "label": "anthropic/claude-opus-5.6 \ud83d\udc8e (LLM)"
+        },
+        {
             "name": "anthropic/claude-sonnet-4.6",
             "label": "anthropic/claude-sonnet-4.6 \ud83d\udc8e (LLM)"
         },
@@ -607,6 +615,10 @@
         {
             "name": "anthropic/claude-sonnet-5.5",
             "label": "anthropic/claude-sonnet-5.5 \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "anthropic/claude-sonnet-5.6",
+            "label": "anthropic/claude-sonnet-5.6 \ud83d\udc8e (LLM)"
         },
         {
             "name": "baseten/bison-1",
@@ -623,18 +635,6 @@
         {
             "name": "cohere/command-a-plus",
             "label": "cohere/command-a-plus \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/Qwen3.5-9B-Q4_K_M.gguf",
-            "label": "community/AkshayCoder48/Qwen3.5-9B-Q4_K_M.gguf (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/chat-model-reasoning",
-            "label": "community/AkshayCoder48/chat-model-reasoning (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/chatgpt-search",
-            "label": "community/AkshayCoder48/chatgpt-search (LLM)"
         },
         {
             "name": "community/AkshayCoder48/claude-fable-5",
@@ -697,44 +697,16 @@
             "label": "community/AkshayCoder48/grok-4-6 (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/kilo-auto-small",
-            "label": "community/AkshayCoder48/kilo-auto-small (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/kimi-k3",
             "label": "community/AkshayCoder48/kimi-k3 (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/lfm-7b",
-            "label": "community/AkshayCoder48/lfm-7b (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/llama3-8b",
-            "label": "community/AkshayCoder48/llama3-8b (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/minimax-m2.7",
-            "label": "community/AkshayCoder48/minimax-m2.7 (LLM)"
         },
         {
             "name": "community/AkshayCoder48/prompt-to-art",
             "label": "community/AkshayCoder48/prompt-to-art \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/qwen",
-            "label": "community/AkshayCoder48/qwen (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/qwen3-coder-480b",
             "label": "community/AkshayCoder48/qwen3-coder-480b (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/vexa",
-            "label": "community/AkshayCoder48/vexa (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-granite-4.2",
-            "label": "community/Brybod123/bryllm-granite-4.2 (LLM)"
         },
         {
             "name": "community/Brybod123/bryllm-granite31-moe",
@@ -749,20 +721,12 @@
             "label": "community/Brybod123/bryllm-nemotron-nano-4b (LLM)"
         },
         {
-            "name": "community/Brybod123/bryllm-qwen3-coder-30b",
-            "label": "community/Brybod123/bryllm-qwen3-coder-30b (LLM)"
-        },
-        {
             "name": "community/Brybod123/bryllm-qwen35-08b",
             "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
         },
         {
             "name": "community/Brybod123/bryllm-qwen35-2b",
             "label": "community/Brybod123/bryllm-qwen35-2b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/brylm-qwen3-coder",
-            "label": "community/Brybod123/brylm-qwen3-coder (LLM)"
         },
         {
             "name": "community/Catniti/agnes-3.0-flash",
@@ -825,16 +789,16 @@
             "label": "community/Guest453/show-your-work (LLM)"
         },
         {
-            "name": "community/JustScriptzz/claude-opus-4-5",
-            "label": "community/JustScriptzz/claude-opus-4-5 (LLM)"
-        },
-        {
             "name": "community/Lorodn4x/deepseek-v4-pro",
             "label": "community/Lorodn4x/deepseek-v4-pro \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
             "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/MarcosFRG/gemma-4-31b",
+            "label": "community/MarcosFRG/gemma-4-31b (LLM)"
         },
         {
             "name": "community/MarcosFRG/gemma-4-31b:paid",
@@ -847,10 +811,6 @@
         {
             "name": "community/MarcosFRG/glm-5.3-flash:paid",
             "label": "community/MarcosFRG/glm-5.3-flash:paid \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/MarcosFRG/metraxai",
-            "label": "community/MarcosFRG/metraxai (LLM)"
         },
         {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
@@ -1057,6 +1017,10 @@
             "label": "community/mhmdrizki803-boop/towers-nova-outreach (LLM)"
         },
         {
+            "name": "community/mikl-shortcuts/ministral-3",
+            "label": "community/mikl-shortcuts/ministral-3 (LLM)"
+        },
+        {
             "name": "community/patbing/tower-researcher",
             "label": "community/patbing/tower-researcher (LLM)"
         },
@@ -1213,6 +1177,10 @@
             "label": "community/tomdacatto/kimi-k3.1-pro \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/tomdacatto/llama-3.1-8B",
+            "label": "community/tomdacatto/llama-3.1-8B (LLM)"
+        },
+        {
             "name": "community/tomdacatto/tower-fieldnotes",
             "label": "community/tomdacatto/tower-fieldnotes (LLM)"
         },
@@ -1251,6 +1219,10 @@
         {
             "name": "community/vendouple/claude-sonnet-5.5:stable",
             "label": "community/vendouple/claude-sonnet-5.5:stable \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/vendouple/deepseek-v4.1-flash-1214",
+            "label": "community/vendouple/deepseek-v4.1-flash-1214 (LLM)"
         },
         {
             "name": "community/vendouple/gpt-6-luna:stable",
@@ -1634,7 +1606,7 @@
         },
         {
             "name": "openai/gpt-6.3-astra",
-            "label": "openai/gpt-6.3-astra \ud83d\udc8e (LLM)"
+            "label": "openai/gpt-6.3-astra (LLM)"
         },
         {
             "name": "openai/gpt-audio-1.5",
