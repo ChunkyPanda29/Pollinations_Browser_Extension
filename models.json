@@ -205,10 +205,6 @@
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
         },
         {
-            "name": "community/vendouple/uncensored-image-v2",
-            "label": "community/vendouple/uncensored-image-v2 \ud83d\udc8e (T2I)"
-        },
-        {
             "name": "google/gemini-2.5-flash-image",
             "label": "google/gemini-2.5-flash-image \ud83d\udc8e (T2I/I2I)"
         },
@@ -365,6 +361,10 @@
             "label": "recraft/recraft-v4.1-vector \ud83d\udc8e (T2I/I2I)"
         },
         {
+            "name": "sourceful/riverflow-v2.7-pro",
+            "label": "sourceful/riverflow-v2.7-pro \ud83d\udc8e (T2I/I2I)"
+        },
+        {
             "name": "stability-ai/stable-diffusion-3.5-large",
             "label": "stability-ai/stable-diffusion-3.5-large \ud83d\udc8e (T2I/I2I)"
         },
@@ -449,6 +449,10 @@
         {
             "name": "bytedance/seedance-2.6",
             "label": "bytedance/seedance-2.6 \ud83d\udc8e (T2V/I2V)"
+        },
+        {
+            "name": "bytedance/seedance-2.6-flash",
+            "label": "bytedance/seedance-2.6-flash \ud83d\udc8e (T2V/I2V)"
         },
         {
             "name": "google/gemini-omni-1.2-flash",
@@ -709,20 +713,16 @@
             "label": "community/AkshayCoder48/qwen3-coder-480b (LLM)"
         },
         {
+            "name": "community/Brybod123/bryllm-granite-4.2",
+            "label": "community/Brybod123/bryllm-granite-4.2 (LLM)"
+        },
+        {
             "name": "community/Brybod123/bryllm-granite31-moe",
             "label": "community/Brybod123/bryllm-granite31-moe (LLM)"
         },
         {
-            "name": "community/Brybod123/bryllm-nemotron-lightning",
-            "label": "community/Brybod123/bryllm-nemotron-lightning (LLM)"
-        },
-        {
             "name": "community/Brybod123/bryllm-nemotron-nano-4b",
             "label": "community/Brybod123/bryllm-nemotron-nano-4b (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-qwen35-08b",
-            "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
         },
         {
             "name": "community/Brybod123/bryllm-qwen35-2b",
@@ -797,10 +797,6 @@
             "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/MarcosFRG/gemma-4-31b",
-            "label": "community/MarcosFRG/gemma-4-31b (LLM)"
-        },
-        {
             "name": "community/MarcosFRG/gemma-4-31b:paid",
             "label": "community/MarcosFRG/gemma-4-31b:paid \ud83d\udc8e (LLM)"
         },
@@ -815,6 +811,10 @@
         {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
             "label": "community/MarcosFRG/qwen3.8-27b:paid \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/MarcosFRG/qwen4-35b-a3b",
+            "label": "community/MarcosFRG/qwen4-35b-a3b \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/Marcus-Mok-GH/pt-copperline",
@@ -867,10 +867,6 @@
         {
             "name": "community/Saauf/laguna-xs-2.1",
             "label": "community/Saauf/laguna-xs-2.1 (LLM)"
-        },
-        {
-            "name": "community/Saauf/llama3.1-8B:ultrafast",
-            "label": "community/Saauf/llama3.1-8B:ultrafast (LLM)"
         },
         {
             "name": "community/Saauf/nemotron-3-ultra",
@@ -1097,10 +1093,6 @@
             "label": "community/rekty/towers-verdant-analytics (LLM)"
         },
         {
-            "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
-            "label": "community/scriptsnsenses-sys/gpt-6-luna:free (LLM)"
-        },
-        {
             "name": "community/sharktide/azure-gpt-5.4-nano",
             "label": "community/sharktide/azure-gpt-5.4-nano (LLM)"
         },
@@ -1181,6 +1173,10 @@
             "label": "community/tomdacatto/llama-3.1-8B (LLM)"
         },
         {
+            "name": "community/tomdacatto/tiered-health-router",
+            "label": "community/tomdacatto/tiered-health-router (LLM)"
+        },
+        {
             "name": "community/tomdacatto/tower-fieldnotes",
             "label": "community/tomdacatto/tower-fieldnotes (LLM)"
         },
@@ -1221,8 +1217,8 @@
             "label": "community/vendouple/claude-sonnet-5.5:stable \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/vendouple/deepseek-v4.1-flash-1214",
-            "label": "community/vendouple/deepseek-v4.1-flash-1214 (LLM)"
+            "name": "community/vendouple/glm-5.3-flash",
+            "label": "community/vendouple/glm-5.3-flash (LLM)"
         },
         {
             "name": "community/vendouple/gpt-6-luna:stable",
@@ -1327,6 +1323,10 @@
         {
             "name": "google/gemini-decision-2",
             "label": "google/gemini-decision-2 \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "google/gemini-helium",
+            "label": "google/gemini-helium \ud83d\udc8e (LLM)"
         },
         {
             "name": "google/gemma-4-26b-a4b-it",
