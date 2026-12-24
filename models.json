@@ -201,12 +201,20 @@
             "label": "community/tomdacatto/grok-imagine-2-quest (T2I)"
         },
         {
+            "name": "community/tomdacatto/nano-banana",
+            "label": "community/tomdacatto/nano-banana (T2I)"
+        },
+        {
             "name": "community/tomdacatto/nano-banana-pro",
             "label": "community/tomdacatto/nano-banana-pro (T2I)"
         },
         {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
+        },
+        {
+            "name": "community/vendouple/nano-banana-pro",
+            "label": "community/vendouple/nano-banana-pro (T2I)"
         },
         {
             "name": "google/gemini-2.5-flash-image",
@@ -1019,6 +1027,10 @@
         {
             "name": "community/mhmdrizki803-boop/towers-nova-outreach",
             "label": "community/mhmdrizki803-boop/towers-nova-outreach (LLM)"
+        },
+        {
+            "name": "community/mikl-shortcuts/ministral-3",
+            "label": "community/mikl-shortcuts/ministral-3 (LLM)"
         },
         {
             "name": "community/patbing/tower-researcher",
