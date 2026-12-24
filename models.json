@@ -201,6 +201,10 @@
             "label": "community/tomdacatto/grok-imagine-2-quest (T2I)"
         },
         {
+            "name": "community/tomdacatto/nano-banana-pro",
+            "label": "community/tomdacatto/nano-banana-pro (T2I)"
+        },
+        {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
         },
@@ -725,12 +729,12 @@
             "label": "community/Brybod123/bryllm-nemotron-nano-4b (LLM)"
         },
         {
-            "name": "community/Brybod123/bryllm-qwen35-2b",
-            "label": "community/Brybod123/bryllm-qwen35-2b (LLM)"
+            "name": "community/Brybod123/bryllm-qwen35-08b",
+            "label": "community/Brybod123/bryllm-qwen35-08b (LLM)"
         },
         {
-            "name": "community/Catniti/agnes-3.0-flash",
-            "label": "community/Catniti/agnes-3.0-flash (LLM)"
+            "name": "community/Brybod123/bryllm-qwen35-2b",
+            "label": "community/Brybod123/bryllm-qwen35-2b (LLM)"
         },
         {
             "name": "community/Catniti/catniti-ai-agent",
@@ -777,6 +781,10 @@
             "label": "community/Creatneworld/sirius-elevator-descent \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/Davizigjojo/blazerrouter",
+            "label": "community/Davizigjojo/blazerrouter (LLM)"
+        },
+        {
             "name": "community/Derlifed/retail-fastfood-interview-coach",
             "label": "community/Derlifed/retail-fastfood-interview-coach (LLM)"
         },
@@ -801,12 +809,8 @@
             "label": "community/MarcosFRG/gemma-4-31b:paid \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/MarcosFRG/glm-5.3-flash",
-            "label": "community/MarcosFRG/glm-5.3-flash (LLM)"
-        },
-        {
-            "name": "community/MarcosFRG/glm-5.3-flash:paid",
-            "label": "community/MarcosFRG/glm-5.3-flash:paid \ud83d\udc8e (LLM)"
+            "name": "community/MarcosFRG/minimax-m3:paid",
+            "label": "community/MarcosFRG/minimax-m3:paid \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
@@ -887,6 +891,10 @@
         {
             "name": "community/ZapGaming/gpt-oss-120b-ultrafast",
             "label": "community/ZapGaming/gpt-oss-120b-ultrafast \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/ZapGaming/llama3.1-8b-xturbo",
+            "label": "community/ZapGaming/llama3.1-8b-xturbo (LLM)"
         },
         {
             "name": "community/afanasevmylife/gazette",
@@ -1011,10 +1019,6 @@
         {
             "name": "community/mhmdrizki803-boop/towers-nova-outreach",
             "label": "community/mhmdrizki803-boop/towers-nova-outreach (LLM)"
-        },
-        {
-            "name": "community/mikl-shortcuts/ministral-3",
-            "label": "community/mikl-shortcuts/ministral-3 (LLM)"
         },
         {
             "name": "community/patbing/tower-researcher",
