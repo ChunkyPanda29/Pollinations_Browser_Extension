@@ -201,20 +201,12 @@
             "label": "community/tomdacatto/grok-imagine-2-quest (T2I)"
         },
         {
-            "name": "community/tomdacatto/nano-banana",
-            "label": "community/tomdacatto/nano-banana (T2I)"
-        },
-        {
-            "name": "community/tomdacatto/nano-banana-pro",
-            "label": "community/tomdacatto/nano-banana-pro (T2I)"
+            "name": "community/tomdacatto/kling-image-3",
+            "label": "community/tomdacatto/kling-image-3 (T2I)"
         },
         {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
-        },
-        {
-            "name": "community/vendouple/nano-banana-pro",
-            "label": "community/vendouple/nano-banana-pro (T2I)"
         },
         {
             "name": "google/gemini-2.5-flash-image",
@@ -653,6 +645,10 @@
             "label": "cohere/command-a-plus \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/AkshayCoder48/chat-model-reasoning-with-search",
+            "label": "community/AkshayCoder48/chat-model-reasoning-with-search (LLM)"
+        },
+        {
             "name": "community/AkshayCoder48/claude-fable-5",
             "label": "community/AkshayCoder48/claude-fable-5 (LLM)"
         },
@@ -761,16 +757,16 @@
             "label": "community/Catniti/gemma-4-31b-it:turbo \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/Catniti/gpt-oss-120b",
-            "label": "community/Catniti/gpt-oss-120b (LLM)"
-        },
-        {
             "name": "community/Catniti/hy4-flash",
             "label": "community/Catniti/hy4-flash \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/Catniti/inkling-2-mini",
             "label": "community/Catniti/inkling-2-mini \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/Catniti/nemotron-3.5-lightning",
+            "label": "community/Catniti/nemotron-3.5-lightning (LLM)"
         },
         {
             "name": "community/Catniti/north-mini-code",
@@ -789,8 +785,8 @@
             "label": "community/Creatneworld/sirius-elevator-descent \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/Davizigjojo/blazerrouter",
-            "label": "community/Davizigjojo/blazerrouter (LLM)"
+            "name": "community/Davizigjojo/S5-Nano",
+            "label": "community/Davizigjojo/S5-Nano (LLM)"
         },
         {
             "name": "community/Derlifed/retail-fastfood-interview-coach",
@@ -899,10 +895,6 @@
         {
             "name": "community/ZapGaming/gpt-oss-120b-ultrafast",
             "label": "community/ZapGaming/gpt-oss-120b-ultrafast \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/ZapGaming/llama3.1-8b-xturbo",
-            "label": "community/ZapGaming/llama3.1-8b-xturbo (LLM)"
         },
         {
             "name": "community/afanasevmylife/gazette",
@@ -1029,6 +1021,10 @@
             "label": "community/mhmdrizki803-boop/towers-nova-outreach (LLM)"
         },
         {
+            "name": "community/mhmdrizki803-boop/towers-pixel-bloom",
+            "label": "community/mhmdrizki803-boop/towers-pixel-bloom (LLM)"
+        },
+        {
             "name": "community/mikl-shortcuts/ministral-3",
             "label": "community/mikl-shortcuts/ministral-3 (LLM)"
         },
@@ -1145,6 +1141,14 @@
             "label": "community/sharktide/inferenceport-ai-kimi-k2.7-code-deep-logician \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/sharktide/inferenceport-ai-lightning-text-v2",
+            "label": "community/sharktide/inferenceport-ai-lightning-text-v2 (LLM)"
+        },
+        {
+            "name": "community/sharktide/inferenceport-ai-lightning-text-v2-expanded-knowledge",
+            "label": "community/sharktide/inferenceport-ai-lightning-text-v2-expanded-knowledge (LLM)"
+        },
+        {
             "name": "community/sharktide/inferenceport-ai-lightning-text-v2.1",
             "label": "community/sharktide/inferenceport-ai-lightning-text-v2.1 \ud83d\udc8e (LLM)"
         },
@@ -1161,12 +1165,20 @@
             "label": "community/sharktide/inferenceport.ai-gpt-oss-20b (LLM)"
         },
         {
+            "name": "community/smplstuff/falcon-h1-tiny",
+            "label": "community/smplstuff/falcon-h1-tiny (LLM)"
+        },
+        {
             "name": "community/smplstuff/title-generator",
             "label": "community/smplstuff/title-generator (LLM)"
         },
         {
             "name": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B",
             "label": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/tomdacatto/Qwen3.8-27B-Uncensored",
+            "label": "community/tomdacatto/Qwen3.8-27B-Uncensored \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/tomdacatto/Qwen3.8-Flash-Next",
@@ -1177,12 +1189,20 @@
             "label": "community/tomdacatto/gemini-3-8-flash \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/tomdacatto/gemma-4-31B-it-uncensored",
+            "label": "community/tomdacatto/gemma-4-31B-it-uncensored \ud83d\udc8e (LLM)"
+        },
+        {
             "name": "community/tomdacatto/gotcha-scout",
             "label": "community/tomdacatto/gotcha-scout (LLM)"
         },
         {
             "name": "community/tomdacatto/kimi-k3.1-pro",
             "label": "community/tomdacatto/kimi-k3.1-pro \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/tomdacatto/llama-3-70B-uncensored",
+            "label": "community/tomdacatto/llama-3-70B-uncensored \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/tomdacatto/llama-3.1-8B",
@@ -1233,6 +1253,10 @@
             "label": "community/vendouple/claude-sonnet-5.5:stable \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/vendouple/gemini-4-carbon",
+            "label": "community/vendouple/gemini-4-carbon (LLM)"
+        },
+        {
             "name": "community/vendouple/glm-5.3-flash",
             "label": "community/vendouple/glm-5.3-flash (LLM)"
         },
@@ -1251,6 +1275,10 @@
         {
             "name": "community/vendouple/gpt-6.2-sol:stable",
             "label": "community/vendouple/gpt-6.2-sol:stable \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/vendouple/kimi-k3.1-pro",
+            "label": "community/vendouple/kimi-k3.1-pro (LLM)"
         },
         {
             "name": "community/vendouple/mimo-v2.6-pro",
