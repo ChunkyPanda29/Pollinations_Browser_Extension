@@ -785,10 +785,6 @@
             "label": "community/Creatneworld/sirius-elevator-descent \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/Davizigjojo/S5-Nano",
-            "label": "community/Davizigjojo/S5-Nano (LLM)"
-        },
-        {
             "name": "community/Derlifed/retail-fastfood-interview-coach",
             "label": "community/Derlifed/retail-fastfood-interview-coach (LLM)"
         },
@@ -1163,10 +1159,6 @@
         {
             "name": "community/sharktide/inferenceport.ai-gpt-oss-20b",
             "label": "community/sharktide/inferenceport.ai-gpt-oss-20b (LLM)"
-        },
-        {
-            "name": "community/smplstuff/falcon-h1-tiny",
-            "label": "community/smplstuff/falcon-h1-tiny (LLM)"
         },
         {
             "name": "community/smplstuff/title-generator",
