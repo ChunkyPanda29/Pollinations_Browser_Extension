@@ -197,14 +197,6 @@
             "label": "community/tomdacatto/grok-imagine-2 \ud83d\udc8e (T2I)"
         },
         {
-            "name": "community/tomdacatto/grok-imagine-2-quest",
-            "label": "community/tomdacatto/grok-imagine-2-quest (T2I)"
-        },
-        {
-            "name": "community/tomdacatto/kling-image-3",
-            "label": "community/tomdacatto/kling-image-3 (T2I)"
-        },
-        {
             "name": "community/vendouple/anima",
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
         },
@@ -645,8 +637,12 @@
             "label": "cohere/command-a-plus \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/chat-model-reasoning-with-search",
-            "label": "community/AkshayCoder48/chat-model-reasoning-with-search (LLM)"
+            "name": "community/AkshayCoder48/chatgpt",
+            "label": "community/AkshayCoder48/chatgpt (LLM)"
+        },
+        {
+            "name": "community/AkshayCoder48/chatgpt-search",
+            "label": "community/AkshayCoder48/chatgpt-search (LLM)"
         },
         {
             "name": "community/AkshayCoder48/claude-fable-5",
@@ -713,6 +709,18 @@
             "label": "community/AkshayCoder48/kimi-k3 (LLM)"
         },
         {
+            "name": "community/AkshayCoder48/meta",
+            "label": "community/AkshayCoder48/meta (LLM)"
+        },
+        {
+            "name": "community/AkshayCoder48/perplexity",
+            "label": "community/AkshayCoder48/perplexity (LLM)"
+        },
+        {
+            "name": "community/AkshayCoder48/perplexity-search",
+            "label": "community/AkshayCoder48/perplexity-search (LLM)"
+        },
+        {
             "name": "community/AkshayCoder48/prompt-to-art",
             "label": "community/AkshayCoder48/prompt-to-art \ud83d\udc8e (LLM)"
         },
@@ -755,6 +763,10 @@
         {
             "name": "community/Catniti/gemma-4-31b-it:turbo",
             "label": "community/Catniti/gemma-4-31b-it:turbo \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/Catniti/gpt-6-luna",
+            "label": "community/Catniti/gpt-6-luna (LLM)"
         },
         {
             "name": "community/Catniti/hy4-flash",
@@ -801,16 +813,8 @@
             "label": "community/Lorodn4x/deepseek-v4-pro \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
-            "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
-        },
-        {
             "name": "community/MarcosFRG/gemma-4-31b:paid",
             "label": "community/MarcosFRG/gemma-4-31b:paid \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "community/MarcosFRG/minimax-m3:paid",
-            "label": "community/MarcosFRG/minimax-m3:paid \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
@@ -891,6 +895,10 @@
         {
             "name": "community/ZapGaming/gpt-oss-120b-ultrafast",
             "label": "community/ZapGaming/gpt-oss-120b-ultrafast \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/ZapGaming/llama3.1-8b-xturbo",
+            "label": "community/ZapGaming/llama3.1-8b-xturbo (LLM)"
         },
         {
             "name": "community/afanasevmylife/gazette",
@@ -1001,12 +1009,24 @@
             "label": "community/fadyabohamza-netizen/frugal (LLM)"
         },
         {
+            "name": "community/immature-yt/alara-nova-1",
+            "label": "community/immature-yt/alara-nova-1 (LLM)"
+        },
+        {
             "name": "community/iotserver24/glm-5.3",
             "label": "community/iotserver24/glm-5.3 \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/iotserver24/gpt-5-6-sol",
+            "label": "community/iotserver24/gpt-5-6-sol (LLM)"
+        },
+        {
             "name": "community/iotserver24/kimi-k3",
             "label": "community/iotserver24/kimi-k3 \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/iotserver24/route-r3ap3r",
+            "label": "community/iotserver24/route-r3ap3r (LLM)"
         },
         {
             "name": "community/mhmdrizki803-boop/towers-hexa-research",
@@ -1021,10 +1041,6 @@
             "label": "community/mhmdrizki803-boop/towers-pixel-bloom (LLM)"
         },
         {
-            "name": "community/mikl-shortcuts/ministral-3",
-            "label": "community/mikl-shortcuts/ministral-3 (LLM)"
-        },
-        {
             "name": "community/patbing/tower-researcher",
             "label": "community/patbing/tower-researcher (LLM)"
         },
@@ -1035,10 +1051,6 @@
         {
             "name": "community/patbing/tower-writer",
             "label": "community/patbing/tower-writer (LLM)"
-        },
-        {
-            "name": "community/pegalink/sensenova-6.8-flash-lite",
-            "label": "community/pegalink/sensenova-6.8-flash-lite (LLM)"
         },
         {
             "name": "community/pollinations-ai/catgpt",
@@ -1165,6 +1177,10 @@
             "label": "community/smplstuff/title-generator (LLM)"
         },
         {
+            "name": "community/solarnode-developement/M3",
+            "label": "community/solarnode-developement/M3 (LLM)"
+        },
+        {
             "name": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B",
             "label": "community/tomdacatto/Humanish-Roleplay-Llama-3.1-8B \ud83d\udc8e (LLM)"
         },
@@ -1245,10 +1261,6 @@
             "label": "community/vendouple/claude-sonnet-5.5:stable \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/vendouple/gemini-4-carbon",
-            "label": "community/vendouple/gemini-4-carbon (LLM)"
-        },
-        {
             "name": "community/vendouple/glm-5.3-flash",
             "label": "community/vendouple/glm-5.3-flash (LLM)"
         },
@@ -1269,10 +1281,6 @@
             "label": "community/vendouple/gpt-6.2-sol:stable \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/vendouple/kimi-k3.1-pro",
-            "label": "community/vendouple/kimi-k3.1-pro (LLM)"
-        },
-        {
             "name": "community/vendouple/mimo-v2.6-pro",
             "label": "community/vendouple/mimo-v2.6-pro \ud83d\udc8e (LLM)"
         },
@@ -1285,8 +1293,16 @@
             "label": "community/voodoohop/email-overview \ud83d\udc8e (LLM)"
         },
         {
+            "name": "community/xiaotian1171/atrium-concierge",
+            "label": "community/xiaotian1171/atrium-concierge (LLM)"
+        },
+        {
             "name": "community/xiaotian1171/atrium-mise-en-place",
             "label": "community/xiaotian1171/atrium-mise-en-place (LLM)"
+        },
+        {
+            "name": "community/xiaotian1171/atrium-tinyfactory",
+            "label": "community/xiaotian1171/atrium-tinyfactory (LLM)"
         },
         {
             "name": "community/zero2launch/gemini-3.6-flash",
@@ -1371,10 +1387,6 @@
         {
             "name": "google/gemma-4-31b-it",
             "label": "google/gemma-4-31b-it \ud83d\udc8e (LLM)"
-        },
-        {
-            "name": "google/gemma-4-31b-it:turbo",
-            "label": "google/gemma-4-31b-it:turbo \ud83d\udc8e (LLM)"
         },
         {
             "name": "heygen/heygen-decision-1",
@@ -1551,6 +1563,10 @@
         {
             "name": "moonshotai/kimi-k3.1-pro-highspeed",
             "label": "moonshotai/kimi-k3.1-pro-highspeed \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "moonshotai/kimi-k3.2-flash",
+            "label": "moonshotai/kimi-k3.2-flash \ud83d\udc8e (LLM)"
         },
         {
             "name": "nace-ai/drex-max-v2",
@@ -1868,11 +1884,6 @@
         {
             "name": "community/fcfngor-ui/multilingual-tts",
             "label": "community/fcfngor-ui/multilingual-tts (Audio)",
-            "voices": []
-        },
-        {
-            "name": "community/fcfngor-ui/translate-and-speak",
-            "label": "community/fcfngor-ui/translate-and-speak (Audio)",
             "voices": []
         },
         {
@@ -2635,6 +2646,34 @@
                 "longpaopao_v3.6",
                 "longhuohuo_v3.6",
                 "longchuanshu_v3.6"
+            ]
+        },
+        {
+            "name": "qwen/qwen-audio-3.1-tts-flash",
+            "label": "qwen/qwen-audio-3.1-tts-flash \ud83d\udc8e (Audio)",
+            "voices": [
+                "Abby_v3.1",
+                "Andy_v3.1",
+                "Ava_v3.1",
+                "Beth_v3.1",
+                "Brian_v3.1",
+                "David_v3.1",
+                "Donna_v3.1",
+                "Emily_v3.1",
+                "Eric_v3.1",
+                "Luca_v3.1",
+                "Luna_v3.1",
+                "longanhuan_v3.1"
+            ]
+        },
+        {
+            "name": "qwen/qwen-audio-3.1-tts-plus",
+            "label": "qwen/qwen-audio-3.1-tts-plus \ud83d\udc8e (Audio)",
+            "voices": [
+                "longanhuan_v3.1",
+                "longanlingxin_v3.1",
+                "longanfengyue_v3.1",
+                "xunanchuan_v3.1"
             ]
         },
         {
