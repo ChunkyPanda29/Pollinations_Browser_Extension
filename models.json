@@ -1121,6 +1121,10 @@
             "label": "community/rekty/towers-verdant-analytics (LLM)"
         },
         {
+            "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
+            "label": "community/scriptsnsenses-sys/gpt-6-luna:free (LLM)"
+        },
+        {
             "name": "community/sharktide/3D-agent",
             "label": "community/sharktide/3D-agent (LLM)"
         },
