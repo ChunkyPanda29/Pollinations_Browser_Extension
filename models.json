@@ -181,10 +181,6 @@
             "label": "community/sharktide/inferenceport-ai-image-ultra \ud83d\udc8e (T2I/I2I)"
         },
         {
-            "name": "community/sharktide/inferenceport-ai-lightning-image-plus",
-            "label": "community/sharktide/inferenceport-ai-lightning-image-plus (T2I/I2I)"
-        },
-        {
             "name": "community/sharktide/inferenceport-ai-lightning-image-turbo",
             "label": "community/sharktide/inferenceport-ai-lightning-image-turbo (T2I/I2I)"
         },
@@ -197,8 +193,8 @@
             "label": "community/vendouple/anima \ud83d\udc8e (T2I)"
         },
         {
-            "name": "community/vendouple/animagine",
-            "label": "community/vendouple/animagine (T2I)"
+            "name": "community/vendouple/uncensored-image-v2",
+            "label": "community/vendouple/uncensored-image-v2 \ud83d\udc8e (T2I)"
         },
         {
             "name": "google/gemini-2.5-flash-image",
@@ -637,10 +633,6 @@
             "label": "cohere/command-a-plus \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/chat-model-reasoning",
-            "label": "community/AkshayCoder48/chat-model-reasoning (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/claude-fable-5",
             "label": "community/AkshayCoder48/claude-fable-5 (LLM)"
         },
@@ -651,10 +643,6 @@
         {
             "name": "community/AkshayCoder48/claude-opus-5",
             "label": "community/AkshayCoder48/claude-opus-5 (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/claude-search",
-            "label": "community/AkshayCoder48/claude-search (LLM)"
         },
         {
             "name": "community/AkshayCoder48/claude-sonnet-5",
@@ -705,16 +693,8 @@
             "label": "community/AkshayCoder48/grok-4-6 (LLM)"
         },
         {
-            "name": "community/AkshayCoder48/jollygen",
-            "label": "community/AkshayCoder48/jollygen (LLM)"
-        },
-        {
             "name": "community/AkshayCoder48/kimi-k3",
             "label": "community/AkshayCoder48/kimi-k3 (LLM)"
-        },
-        {
-            "name": "community/AkshayCoder48/minimax-m2.7",
-            "label": "community/AkshayCoder48/minimax-m2.7 (LLM)"
         },
         {
             "name": "community/AkshayCoder48/prompt-to-art",
@@ -725,28 +705,8 @@
             "label": "community/AkshayCoder48/qwen3-coder-480b (LLM)"
         },
         {
-            "name": "community/Brybod123/bryllm-deepseek-coder-v2",
-            "label": "community/Brybod123/bryllm-deepseek-coder-v2 (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-deepseek-r1-8b",
-            "label": "community/Brybod123/bryllm-deepseek-r1-8b (LLM)"
-        },
-        {
             "name": "community/Brybod123/bryllm-granite31-moe",
             "label": "community/Brybod123/bryllm-granite31-moe (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-laguna-xs-21",
-            "label": "community/Brybod123/bryllm-laguna-xs-21 (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-nemotron-cascade-2",
-            "label": "community/Brybod123/bryllm-nemotron-cascade-2 (LLM)"
-        },
-        {
-            "name": "community/Brybod123/bryllm-north-mini-code",
-            "label": "community/Brybod123/bryllm-north-mini-code (LLM)"
         },
         {
             "name": "community/Catniti/catniti-ai-agent",
@@ -775,6 +735,10 @@
         {
             "name": "community/Catniti/inkling-2-mini",
             "label": "community/Catniti/inkling-2-mini \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/Catniti/muse-glimmer-30b",
+            "label": "community/Catniti/muse-glimmer-30b (LLM)"
         },
         {
             "name": "community/Catniti/nemotron-3.5-lightning",
@@ -813,12 +777,20 @@
             "label": "community/Guest453/show-your-work (LLM)"
         },
         {
+            "name": "community/JustScriptzz/claude-opus-4-5",
+            "label": "community/JustScriptzz/claude-opus-4-5 (LLM)"
+        },
+        {
             "name": "community/Lorodn4x/deepseek-v4-pro",
             "label": "community/Lorodn4x/deepseek-v4-pro \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid",
             "label": "community/MarcosFRG/deepseek-v4.1-flash-1017:paid \ud83d\udc8e (LLM)"
+        },
+        {
+            "name": "community/MarcosFRG/metraxai",
+            "label": "community/MarcosFRG/metraxai (LLM)"
         },
         {
             "name": "community/MarcosFRG/qwen3.8-27b:paid",
@@ -903,10 +875,6 @@
         {
             "name": "community/afanasevmylife/gazette",
             "label": "community/afanasevmylife/gazette (LLM)"
-        },
-        {
-            "name": "community/afanasevmylife/polyrouter",
-            "label": "community/afanasevmylife/polyrouter (LLM)"
         },
         {
             "name": "community/aikhusus2025-ctrl/ember-perch",
@@ -995,10 +963,6 @@
         {
             "name": "community/fabricetayou/pica",
             "label": "community/fabricetayou/pica (LLM)"
-        },
-        {
-            "name": "community/fadyabohamza-netizen/frugal",
-            "label": "community/fadyabohamza-netizen/frugal (LLM)"
         },
         {
             "name": "community/immature-yt/alara-nova-1",
@@ -1225,12 +1189,12 @@
             "label": "community/tomdacatto/llama-3-70B-uncensored \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/tomdacatto/qwen-3.8-27B-fast",
-            "label": "community/tomdacatto/qwen-3.8-27B-fast (LLM)"
+            "name": "community/tomdacatto/mistral-5-flash",
+            "label": "community/tomdacatto/mistral-5-flash \ud83d\udc8e (LLM)"
         },
         {
-            "name": "community/tomdacatto/tiered-health-router",
-            "label": "community/tomdacatto/tiered-health-router (LLM)"
+            "name": "community/tomdacatto/mistral-5-nano",
+            "label": "community/tomdacatto/mistral-5-nano \ud83d\udc8e (LLM)"
         },
         {
             "name": "community/tomdacatto/tower-fieldnotes",
@@ -1335,6 +1299,10 @@
         {
             "name": "community/xiaotian1171/atrium-papertrail-bio",
             "label": "community/xiaotian1171/atrium-papertrail-bio (LLM)"
+        },
+        {
+            "name": "community/xiaotian1171/atrium-shelflife",
+            "label": "community/xiaotian1171/atrium-shelflife (LLM)"
         },
         {
             "name": "community/xiaotian1171/atrium-soundpost",
@@ -1817,6 +1785,10 @@
             "label": "tencent/hy4-flash (LLM)"
         },
         {
+            "name": "tencent/hy4.1-flash",
+            "label": "tencent/hy4.1-flash (LLM)"
+        },
+        {
             "name": "thinkingmachines/inkling-2-mini",
             "label": "thinkingmachines/inkling-2-mini \ud83d\udc8e (LLM)"
         },
@@ -1920,6 +1892,47 @@
             "name": "community/sharktide/tts-1:azure",
             "label": "community/sharktide/tts-1:azure \ud83d\udc8e (Audio)",
             "voices": []
+        },
+        {
+            "name": "elevenlabs/eleven-flash-v2",
+            "label": "elevenlabs/eleven-flash-v2 \ud83d\udc8e (Audio)",
+            "voices": [
+                "alloy",
+                "echo",
+                "fable",
+                "onyx",
+                "nova",
+                "shimmer",
+                "ash",
+                "ballad",
+                "coral",
+                "sage",
+                "verse",
+                "rachel",
+                "domi",
+                "bella",
+                "elli",
+                "charlotte",
+                "dorothy",
+                "sarah",
+                "emily",
+                "lily",
+                "matilda",
+                "adam",
+                "antoni",
+                "arnold",
+                "josh",
+                "sam",
+                "daniel",
+                "charlie",
+                "james",
+                "fin",
+                "callum",
+                "liam",
+                "george",
+                "brian",
+                "bill"
+            ]
         },
         {
             "name": "elevenlabs/eleven-flash-v2.5",
@@ -2096,6 +2109,47 @@
             ]
         },
         {
+            "name": "elevenlabs/eleven-v3-conversational",
+            "label": "elevenlabs/eleven-v3-conversational \ud83d\udc8e (Audio)",
+            "voices": [
+                "alloy",
+                "echo",
+                "fable",
+                "onyx",
+                "nova",
+                "shimmer",
+                "ash",
+                "ballad",
+                "coral",
+                "sage",
+                "verse",
+                "rachel",
+                "domi",
+                "bella",
+                "elli",
+                "charlotte",
+                "dorothy",
+                "sarah",
+                "emily",
+                "lily",
+                "matilda",
+                "adam",
+                "antoni",
+                "arnold",
+                "josh",
+                "sam",
+                "daniel",
+                "charlie",
+                "james",
+                "fin",
+                "callum",
+                "liam",
+                "george",
+                "brian",
+                "bill"
+            ]
+        },
+        {
             "name": "elevenlabs/eleven-v3:dialogue",
             "label": "elevenlabs/eleven-v3:dialogue \ud83d\udc8e (Audio)",
             "voices": [
@@ -2219,6 +2273,47 @@
             ]
         },
         {
+            "name": "elevenlabs/eleven-voice-changer-v2",
+            "label": "elevenlabs/eleven-voice-changer-v2 \ud83d\udc8e (Audio)",
+            "voices": [
+                "alloy",
+                "echo",
+                "fable",
+                "onyx",
+                "nova",
+                "shimmer",
+                "ash",
+                "ballad",
+                "coral",
+                "sage",
+                "verse",
+                "rachel",
+                "domi",
+                "bella",
+                "elli",
+                "charlotte",
+                "dorothy",
+                "sarah",
+                "emily",
+                "lily",
+                "matilda",
+                "adam",
+                "antoni",
+                "arnold",
+                "josh",
+                "sam",
+                "daniel",
+                "charlie",
+                "james",
+                "fin",
+                "callum",
+                "liam",
+                "george",
+                "brian",
+                "bill"
+            ]
+        },
+        {
             "name": "elevenlabs/music-v2",
             "label": "elevenlabs/music-v2 \ud83d\udc8e (Audio)",
             "voices": []
@@ -2241,6 +2336,11 @@
         {
             "name": "elevenlabs/stem-separation",
             "label": "elevenlabs/stem-separation \ud83d\udc8e (Audio)",
+            "voices": []
+        },
+        {
+            "name": "elevenlabs/voice-design-v4",
+            "label": "elevenlabs/voice-design-v4 \ud83d\udc8e (Audio)",
             "voices": []
         },
         {
