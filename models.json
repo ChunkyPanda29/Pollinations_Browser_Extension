@@ -1938,6 +1938,11 @@
             "voices": []
         },
         {
+            "name": "community/Catniti/whisper-large-v3",
+            "label": "community/Catniti/whisper-large-v3 (Audio)",
+            "voices": []
+        },
+        {
             "name": "community/Catniti/whisper-large-v3-turbo",
             "label": "community/Catniti/whisper-large-v3-turbo (Audio)",
             "voices": []
